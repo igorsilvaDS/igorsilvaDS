@@ -6,7 +6,7 @@ Exploring several `technologies` to create automations that optimize entire work
 ```py
 import DataScience-Solutions as ds
 import NeuralNetwork as nn
-import Automation from Automatos
+from Automation import Automatos
 ```
 
   <h3>I work with:</h3>
