@@ -1,4 +1,4 @@
-## Welcome to my Development Area!
+## Data Solutions | Stay Creative
 
 Exploring several `technologies` to create automations that optimize entire workflows, searching to explain the **'why'** behind data, discovering AI implementations that banefits everyone, and so on.  
 <br>
